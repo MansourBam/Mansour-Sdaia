@@ -4,7 +4,9 @@
 
 **[Open in Colab · Start here](https://colab.research.google.com/github/almiyead-rgb/awlawiya-ai-software-workshop/blob/ba4b857fe74eb5804fcf0a3395bdb7262a77b053/notebooks/Awlawiya.ipynb#scrollTo=start)** · [Jump to the daily Colab labs](#2-build-and-verify)
 
-[Open the student site and slide decks](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/) · [Create your own learner repository](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/generate)
+[![Open student website](docs/assets/open-student-website.svg)](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/)
+
+[Create your own learner repository](https://github.com/almiyead-rgb/awlawiya-ai-software-workshop/generate)
 
 **Student guides:** [Set up, name, connect and save](STUDENT_GUIDE.md) · [README template](templates/LEARNER_README.md) · [Architecture template](templates/LEARNER_ARCHITECTURE.md) · [Final check and handoff](SUBMISSION.md#copyable-handoff) · [Evidence rubric and example](RUBRIC.md)
 
