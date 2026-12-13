@@ -28,9 +28,9 @@ Use these videos when you want another explanation. They are not assignments. Fo
 | --- | --- | --- | --- |
 | D2.A | [Docker basic terms · Expert Devs](https://www.youtube.com/watch?v=Cu42b_hjHfs&t=1179s) (Arabic) | 19:39–22:07 | Distinguish the Dockerfile, the image, and a running container. Stop before installation. |
 | D2.A | [Read a Dockerfile · LearnThatStack](https://www.youtube.com/watch?v=ObhdD49AEYw&t=494s) (English) | 8:14–11:10 · **Start here** | Separate build instructions from the process that starts at runtime. |
-| D2.B | [Docker host and container ports · TechWorld with Nana](https://www.youtube.com/watch?v=0spp_CRM3tQ&t=180s) (English) | 3:00–5:12 | Connect the port mapping to Awlawiya: host 8081, container 8000. |
+| D2.B | [Docker host and container ports · TechWorld with Nana](https://www.youtube.com/watch?v=xGn7cFR3ARU&t=608s) (English) | From 10:08 | Connect the port mapping to Awlawiya: host 8081, container 8000. |
 | D2.B | [Docker Compose basics · DevOps with David](https://www.youtube.com/watch?v=-FUZCvUecn8&t=217s) (Arabic) | 3:37–8:26 | Read a Compose file, then find the api and smoke services in your lab. |
-| D2.B | [Health checks and startup order · Cultura DevOps](https://www.youtube.com/watch?v=fQwxnJbgtUQ&t=134s) | 2:14–4:12 · **Start here** | See why running is not the same as ready. Trace /ready in the Awlawiya example. |
+| D2.B | [Health checks and startup order · WittCode](https://www.youtube.com/watch?v=pCY6khpKqM4&t=129s) (English) | 2:09–3:54 · **Start here** | See why running is not the same as ready. Trace /ready in the Awlawiya example. |
 | D2.C | [Parameterize tests with pytest · ProgrammingKnowledge](https://www.youtube.com/watch?v=7qMhuVGqGY4) (English) | Focused tutorial | Use one test for several model-file cases rather than duplicating test code. |
 | D2.C | [Check a workflow run · GitHub](https://www.youtube.com/watch?v=BQrohJ3PT7I&t=376s) (English) | 6:16–7:26 | In your run, find Run Compose acceptance and Verify the Day 2 port and image label. |
 
