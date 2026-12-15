@@ -51,14 +51,69 @@ If the model cannot load, `/health` remains available while `/ready` and `/v1/pr
 
 ## Repository Structure
 
-- `notebooks/Awlawiya.ipynb` - learner-editable three-day workshop notebook
-- `tools/materialize.py` - extracts marked project files from the notebook
-- `tools/qa_local.py` - reproduces the local stage and regression checks
-- `tools/qa_sync.cjs` - checks Drive and GitHub synchronization behavior without network access
-- `reference/` - reference application, model, tests, dependencies, Docker, and Compose files
-- `docs/` - workshop website and slide HTML
-- `sync/Code.gs` - optional Google Apps Script snapshot synchronization
-- `.github/workflows/workshop.yml` - verification, Compose acceptance, publishing, and staging workflow
+```text
+.
+├── .github/
+│   └── workflows/
+│       └── workshop.yml
+├── docs/
+│   ├── assets/
+│   │   └── open-student-website.svg
+│   ├── .nojekyll
+│   ├── day1.html
+│   ├── day2.html
+│   ├── day3.html
+│   ├── deck.js
+│   ├── index.html
+│   ├── slides.txt
+│   └── style.css
+├── notebooks/
+│   └── Awlawiya.ipynb
+├── reference/
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── domain.py
+│   │   ├── main.py
+│   │   ├── model_adapter.py
+│   │   └── settings.py
+│   ├── model/
+│   │   └── priority.json
+│   ├── scripts/
+│   │   ├── smoke.py
+│   │   └── train_demo_model.py
+│   ├── tests/
+│   │   ├── test_api.py
+│   │   ├── test_behavior.py
+│   │   └── test_core.py
+│   ├── .dockerignore
+│   ├── .env.example
+│   ├── Dockerfile
+│   ├── README.md
+│   ├── REVIEW.md
+│   ├── compose.yaml
+│   ├── pyproject.toml
+│   ├── requirements-dev.txt
+│   └── requirements.txt
+├── sync/
+│   └── Code.gs
+├── templates/
+│   ├── LEARNER_ARCHITECTURE.md
+│   └── LEARNER_README.md
+├── tools/
+│   ├── make_notebook.py
+│   ├── make_slides.py
+│   ├── materialize.py
+│   ├── qa_local.py
+│   └── qa_sync.cjs
+├── .gitignore
+├── Awlawiya.ipynb
+├── INSTRUCTOR.md
+├── README.md
+├── RUBRIC.md
+├── RUN_RESULTS.md
+├── SYNC.md
+└── TROUBLESHOOTING.md
+```
 
 ## Quick Start
 
@@ -90,3 +145,7 @@ The Compose configuration maps host port `8000` to container port `8000` by defa
 This project was completed for the **Software Engineering Practices for AI Systems (Awlawiya)** workshop, delivered by **SDAIA Academy** via **Learning Space** as a three-day, on-site program. Session: **December 2026**.
 
 Training-program reference: SDAIA Academy on GitHub.
+
+## Peer Review
+
+Thanks to **Mohammed Alqahtanni** for reviewing these changes.
