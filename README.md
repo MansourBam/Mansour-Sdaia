@@ -140,12 +140,11 @@ docker compose run --rm --no-deps smoke
 
 The Compose configuration maps host port `8000` to container port `8000` by default. `MODEL_PATH` defaults to `/service/model/priority.json`.
 
+## Peer Review
+- Pull request and changes reviewed by **[Sultan AL-Otaibi]**.
+
 ## Training-program attribution
 
 This project was completed for the **Software Engineering Practices for AI Systems (Awlawiya)** workshop, delivered by **SDAIA Academy** via **Learning Space** as a three-day, on-site program. Session: **December 2026**.
 
-Training-program reference: SDAIA Academy on GitHub.
-
-## Peer Review
-
-Thanks to **Mohammed Alqahtanni** for reviewing these changes.
+Training-program reference: [Sdaia Academy](https://github.com/SDAIAAcademy)
