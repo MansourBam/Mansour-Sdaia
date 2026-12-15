@@ -2,7 +2,7 @@ name: Workshop CI and release
 
 on:
   push:
-    branches: [main, 'workshop/**']
+    branches: [main, workshop, 'workshop/**']
     tags: ['v*']
   pull_request:
     branches: [main]
@@ -29,6 +29,9 @@ jobs:
         run: |
           stage=$(python tools/materialize.py notebooks/Awlawiya.ipynb build)
           echo "stage=$stage" >> "$GITHUB_OUTPUT"
+      - name: Compile Python source
+        working-directory: build
+        run: python -m compileall -q app
       - name: Install and test
         working-directory: build
         run: |
