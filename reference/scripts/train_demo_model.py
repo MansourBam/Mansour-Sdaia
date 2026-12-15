@@ -4,7 +4,7 @@ import json
 import random
 from pathlib import Path
 
-from sklearn.linear_model import LogisticRegression  # type: ignore[import-untyped]
+from sklearn.linear_model import LogisticRegression
 
 rng = random.Random(204)
 features = ["hours_open", "followups", "service_interrupted"]

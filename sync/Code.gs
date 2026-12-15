@@ -1,4 +1,3 @@
-/** Optional personal, one-way snapshot sync: one Drive file -> one workshop branch. */
 function syncAwlawiya() {
   const lock = LockService.getScriptLock();
   if (!lock.tryLock(2000)) return;
@@ -54,7 +53,6 @@ function syncAwlawiya() {
   }
 }
 
-/** Compare instructional content, not output, cursor state, or execution count. */
 function notebookSnapshot_(note) {
   if (note.nbformat !== 4 || !Array.isArray(note.cells)) throw Error("Expected a notebook.");
   let stage = 0;

@@ -4,7 +4,6 @@ Use these videos when you want another explanation. They are not assignments. Fo
 
 [Day 1](#day-1) · [Day 2](#day-2) · [Day 3](#day-3) · [Student website](https://almiyead-rgb.github.io/awlawiya-ai-software-workshop/#videos)
 
-<!-- Keep this list in sync with the Optional videos section on docs/index.html. -->
 
 ## Day 1
 

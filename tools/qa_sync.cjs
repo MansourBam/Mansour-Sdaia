@@ -1,4 +1,3 @@
-/* Run with node tools/qa_sync.cjs. No network: simulate Drive and GitHub responses. */
 const fs = require("node:fs");
 const vm = require("node:vm");
 const assert = require("node:assert/strict");
